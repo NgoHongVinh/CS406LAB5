@@ -27,8 +27,7 @@ streamlit run app.py
 ```text
 dataset/
 ├── images/
-├── annotations/
-└── annotationsYOLO/
+├── labels/
 ```
 
 ### 2. Convert Labels
@@ -70,3 +69,5 @@ CS406LAB5/
 ├── label_convert.py
 └── data_split.py
 ```
+
+Note: Em đã tải trọng số mô hình lên ở best.pt. 
