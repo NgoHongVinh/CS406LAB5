@@ -1,0 +1,10 @@
+
+train: /content/content/MyDrive/ObjectDetection/images/train
+val: /content/content/MyDrive/ObjectDetection/images/val
+test: /content/content/MyDrive/ObjectDetection/images/test
+
+nc: 2
+
+names:
+  0: without_mask
+  1: with_mask
